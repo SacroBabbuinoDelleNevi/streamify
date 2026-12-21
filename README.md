@@ -11,7 +11,7 @@ cd into the directory, then:
 ```g++ streamify.cpp -o streamify```  
 And you're all set up. If you want it to be reachable from every folder you can add it to your path using:  
 ```export PATH=$PATH:/full/path/to/streamify/```
-and add it to your (shell)rc file to make it permanent, or you may want to put it in the ~/.local/bin folder, also where install.sh puts it.
+and add it to your (shell)rc file to make it permanent, or you may want to put the executable in `~/.local/bin` (user only) or `/usr/local/bin` (system-wide) , where also install.sh puts it.
 ### USAGE:  
 	[INPUT] | streamify [OPTIONS]  
 	streamify [OPTIONS] < [FILE]  
