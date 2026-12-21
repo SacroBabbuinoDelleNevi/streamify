@@ -20,4 +20,4 @@ and add it to your (shell)rc file to make it permanent, or you may want to put t
 	doesn't exist it is created, otherwise is overwritten.    
 	-x --hextreme [INT <= 255] (0): specify whether streamify should separate  
 	every n characters with a space  
-	-d --delimiter [CHAR] (' '): specify delimiter. 
+	-d --delimiter [CHAR] (' '): specify the character to insert instead of the line feeds. 
