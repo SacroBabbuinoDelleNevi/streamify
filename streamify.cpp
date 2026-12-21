@@ -67,7 +67,7 @@ void help() {
         "OPTIONS:\n"
         "\t-f --file [FILENAME] (stdout): the file streamify will write to. If it\n\tdoesn't exist it is created, otherwise overwritten\n"
         "\t-x --hextreme [INT <= 255] (0): specify whether streamify should separate\n\tevery n characters with a space\n"
-        "\t-d --delimiter [CHAR] (' '): specify delimiter.\n"
+        "\t-d --delimiter [CHAR] (''): specify the character to insert instead of the line feeds.\n"
     );
 }
 
@@ -92,7 +92,7 @@ char *streamify(char delimiter, int hextreme) {
                     effective_length % (hextreme + 1) == 0 ? ' ' : getchar() 
             : getchar();
         if(c == EOF) {break;}
-        if(c == '\n') {c = delimiter;}
+        if(c == '\n') {if(hextreme){effective_length--; continue;} else c = delimiter;}
         streamified[effective_length - 1] = c;
     }
 
