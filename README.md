@@ -3,7 +3,7 @@ A C++ tool to reformat the unsettling '\n' and to eventually space every n chara
 
 ## Installation
 #### Auto
-Download the install.sh nd launch it. That's it.
+Download the install.sh and launch it. That's it.
 
 #### Manual
 ```git clone "https://github.com/SacroBabbuinoDelleNevi/streamify.git"```  
