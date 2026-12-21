@@ -1,5 +1,5 @@
 # Streamify
-A C++ tool to reformat the unsettling '\n' and to eventually space every n characters. I use it to reformat hex dumps that are interrupted or to make hex-streams readable by other tools that only accept spaces as separators.  
+A C++ tool to reformat the unsettling '\n' and to eventually space every n characters. I use it to reformat hex dumps that are interrupted by line feeds or to make hex-streams readable by other tools that only accept spaces as separators. An example usage is giving `streamify` an input file containing some line feed interrupted text and it will output the same text but with spaces instead of line feeds. If you specify `-x 2` it will also space characters in pairs. Hope you like it ;)
 
 ## Installation
 #### Auto
