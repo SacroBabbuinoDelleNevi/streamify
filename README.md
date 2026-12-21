@@ -8,7 +8,7 @@ And since it is a C++ program, you have to have g++ installed
 cd into the directory, then:  
 ```g++ streamify.cpp -o streamify```  
 And you're all set up. If you want it to be reachable from every folder you can add it to your path using:  
-```export PATH=PATH:/full/path/to/streamify/```
+```export PATH=$PATH:/full/path/to/streamify/```
 and add it to your (shell)rc file to make it permanent.
 ### USAGE:  
 	[INPUT] | streamify [OPTIONS]  
