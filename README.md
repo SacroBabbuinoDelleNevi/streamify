@@ -2,7 +2,10 @@
 A C++ tool to reformat the unsettling '\n' and to eventually space every n characters. I use it to reformat hex dumps that are interrupted or to make hex-streams readable by other tools that only accept spaces as separators.  
 
 ## Installation
-I've written an install.sh, but essentially you have to:  
+#### Auto
+Download the install.sh nd launch it. That's it.
+
+#### Manual
 ```git clone "https://github.com/SacroBabbuinoDelleNevi/streamify.git"```  
 And since it is a C++ program, you have to have g++ installed  
 cd into the directory, then:  
